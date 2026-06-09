@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="styles.css">
+    <title>Calendario Personal</title>
+</head>
+<body>
+
+    <header class="header-container">
+        <img src="icono.png" class="header-icon">
+        <h1>CALENDARIO PERSONAL</h1>
+        <img src="icono.png" class="header-icon">
+    </header>
+
+    <div class="main-layout">
+        <div id="calendar" class="calendar-grid"></div>
+        
+        <div class="side-panel">
+            <h2>Mis Notas</h2>
+            <textarea id="mainNotes" placeholder="Escribe aquí tus pendientes..."></textarea>
+            <button onclick="saveNotes()">Guardar Notas</button>
+        </div>
+    </div>
+
+    <div id="taskModal" class="modal hidden">
+        <h3 id="modalDate"></h3>
+        <input type="text" id="taskInput" placeholder="¿Qué tienes que hacer?">
+        <div class="modal-buttons">
+            <button onclick="saveTask()">Guardar</button>
+            <button onclick="deleteTask()">Borrar</button>
+            <button onclick="closeModal()">Cerrar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
